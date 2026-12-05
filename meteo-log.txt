@@ -1,0 +1,7 @@
+Météo du 2026-12-05T12:35:25+00:00 — 2351 nœuds
+  HTTP 429 sur https://api.open-meteo.com/v1/forecast?latitude=47.3220%2C47.3550%2C47.3880%2C47.4210%2C47.4540%2C47.4870%2C47.5200%2C47.5530%2C47.5860%2C47.6190%2C47.6520%2C47.6850%2C47.7180%2C47 : '{"reason":"Minutely API request limit exceeded. Please try again in one minute.","error":true}'
+  HTTP 429 sur https://api.open-meteo.com/v1/forecast?latitude=47.7510%2C47.7840%2C47.8170%2C47.8500%2C47.8830%2C47.9160%2C47.9490%2C47.9820%2C48.0150%2C48.0480%2C48.0810%2C48.1140%2C48.1470%2C48 : '{"reason":"Minutely API request limit exceeded. Please try again in one minute.","error":true}'
+  HTTP 429 sur https://api.open-meteo.com/v1/forecast?latitude=48.4440%2C48.4770%2C48.5100%2C48.5430%2C47.7180%2C47.7510%2C47.7840%2C47.8170%2C47.8500%2C47.8830%2C47.9160%2C47.9490%2C47.9820%2C48 : '{"reason":"Minutely API request limit exceeded. Please try again in one minute.","error":true}'
+Nœuds obtenus : 2351/2351, lots en échec : 0
+meteo.json : 430 ko
+Exemple (premier nœud, aujourd'hui) : {'er': 49.7, 'r7': 10.2, 'r15': 39.0, 'r30': 60.4, 't7': 9.7, 'fmin': 5.3, 'sm': 0.364, 'ts': 9.5, 'drop': -1.1}
