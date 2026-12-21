@@ -1,23 +1,23 @@
-Entraînement du 2026-12-20T10:50:42+00:00 — budget de 330 appels météo
+Entraînement du 2026-12-21T12:58:54+00:00 — budget de 330 appels météo
 Terrain : chargé
 Relevés perso anonymes : 0
   sources principales : {'Observation.org, Nature data from around the World': 5073, 'iNaturalist Research-grade Observations': 2324, 'Fungus Conservation Trust - CATE': 1831, 'Funbel - the chorological database ‘Fungi of Belgium’ of the Royal Flemish Mycological Society': 1419, 'Fungal Records Database of Britain and Ireland': 1345, 'Observations opportunistes de flore vasculaire, bryophytes, champignons et lichens-Observations opportunistes Flore, Fonge et Bryophytes du CRPF en Midi-Pyrénées': 171, 'HBRG Fungus, Lichen & Lower Plants Dataset': 104, 'INBO collaborator Occurrences of fungi recorded in waarnemingen.be in Flanders, Belgium': 93} — FongiFrance, sociétés mycologiques, INPN : 2262
   dont jeux FongiFrance / FongiBase : 106 (7 jeux)
-Boletus edulis : 14118 observations datées depuis 1990 — France 1959 (dont 126 dans l'Ouest, 582 avant 2010), voisins 12159 {'GB': 5123, 'IE': 53, 'BE': 1626, 'NL': 5243, 'LU': 114} ; dates de remplissage écartées 137 ; météo en cache 3291, à compléter 261 — par mois [15, 7, 11, 7, 24, 102, 430, 1710, 4547, 5578, 1576, 111]
+Boletus edulis : 14118 observations datées depuis 1990 — France 1959 (dont 126 dans l'Ouest, 582 avant 2010), voisins 12159 {'GB': 5123, 'IE': 53, 'BE': 1626, 'NL': 5243, 'LU': 114} ; dates de remplissage écartées 137 ; météo en cache 3374, à compléter 178 — par mois [15, 7, 11, 7, 24, 102, 430, 1710, 4547, 5578, 1576, 111]
   sources principales : {'Observation.org, Nature data from around the World': 5135, 'Fungal Records Database of Britain and Ireland': 1789, 'Fungus Conservation Trust - CATE': 1740, 'iNaturalist Research-grade Observations': 993, 'Funbel - the chorological database ‘Fungi of Belgium’ of the Royal Flemish Mycological Society': 832, 'HBRG Fungus, Lichen & Lower Plants Dataset': 213, 'NE Scotland fungus and lichen records 1800-2010': 174, 'Swiss National Fungi Databank': 148} — FongiFrance, sociétés mycologiques, INPN : 1320
   dont jeux FongiFrance / FongiBase : 65 (7 jeux)
-Cantharellus cibarius : 12454 observations datées depuis 1990 — France 1358 (dont 54 dans l'Ouest, 541 avant 2010), voisins 11096 {'GB': 4976, 'IE': 48, 'BE': 926, 'NL': 5075, 'LU': 71} ; dates de remplissage écartées 237 ; météo en cache 3578, à compléter 204 — par mois [97, 15, 7, 6, 159, 709, 1636, 2664, 3017, 2824, 946, 374]
+Cantharellus cibarius : 12454 observations datées depuis 1990 — France 1358 (dont 54 dans l'Ouest, 541 avant 2010), voisins 11096 {'GB': 4976, 'IE': 48, 'BE': 926, 'NL': 5075, 'LU': 71} ; dates de remplissage écartées 237 ; météo en cache 3661, à compléter 121 — par mois [97, 15, 7, 6, 159, 709, 1636, 2664, 3017, 2824, 946, 374]
   sources principales : {'Fungus Conservation Trust - CATE': 790, 'Fungal Records Database of Britain and Ireland': 766, 'iNaturalist Research-grade Observations': 458, 'Funbel - the chorological database ‘Fungi of Belgium’ of the Royal Flemish Mycological Society': 167, 'Observations opportunistes de flore vasculaire, bryophytes, champignons et lichens-Observations opportunistes Flore, Fonge et Bryophytes du CRPF en Midi-Pyrénées': 138, 'ONF - Observations et inventaires MOA ONF-ONF - Observations opportunistes et inventaires': 59, 'Données mycologiques FongiFrance-Inventaire mycologique de Haute-Normandie - J.-C. Malaval': 58, "Observations opportunistes de flore vasculaire, bryophytes, champignons et lichens-Observations opportunistes Fonge des bénévoles de l'Association mycologique de Bigorre": 52} — FongiFrance, sociétés mycologiques, INPN : 642
   dont jeux FongiFrance / FongiBase : 86 (6 jeux)
-Craterellus tubaeformis : 3227 observations datées depuis 1990 — France 1074 (dont 75 dans l'Ouest, 354 avant 2010), voisins 2153 {'GB': 1906, 'IE': 25, 'BE': 185, 'NL': 12, 'LU': 25} ; dates de remplissage écartées 282 ; météo en cache 1629, à compléter 114 — par mois [53, 31, 4, 4, 2, 17, 28, 173, 760, 1274, 638, 243]
+Craterellus tubaeformis : 3227 observations datées depuis 1990 — France 1074 (dont 75 dans l'Ouest, 354 avant 2010), voisins 2153 {'GB': 1906, 'IE': 25, 'BE': 185, 'NL': 12, 'LU': 25} ; dates de remplissage écartées 282 ; météo en cache 1711, à compléter 32 — par mois [53, 31, 4, 4, 2, 17, 28, 173, 760, 1274, 638, 243]
   sources principales : {'Fungus Conservation Trust - CATE': 372, 'iNaturalist Research-grade Observations': 280, 'Fungal Records Database of Britain and Ireland': 221, 'Observations opportunistes de flore vasculaire, bryophytes, champignons et lichens-Observations opportunistes Flore, Fonge et Bryophytes du CRPF en Midi-Pyrénées': 90, 'Swiss National Fungi Databank': 53, 'Funbel - the chorological database ‘Fungi of Belgium’ of the Royal Flemish Mycological Society': 52, 'Observation.org, Nature data from around the World': 41, '31 - Import de données pour MycoflAURA - Import anciennes données 2013': 30} — FongiFrance, sociétés mycologiques, INPN : 357
   dont jeux FongiFrance / FongiBase : 44 (8 jeux)
 Craterellus cornucopioides : 1598 observations datées depuis 1990 — France 770 (dont 18 dans l'Ouest, 254 avant 2010), voisins 828 {'GB': 719, 'IE': 5, 'BE': 75, 'NL': 6, 'LU': 23} ; dates de remplissage écartées 217 ; météo en cache 1078, à compléter 0 — par mois [14, 2, 3, 5, 2, 14, 47, 141, 380, 641, 298, 51]
   sources principales : {'Observation.org, Nature data from around the World': 1881, 'Fungus Conservation Trust - CATE': 1732, 'Fungal Records Database of Britain and Ireland': 1370, 'iNaturalist Research-grade Observations': 385, 'Funbel - the chorological database ‘Fungi of Belgium’ of the Royal Flemish Mycological Society': 338, 'Observations opportunistes de flore vasculaire, bryophytes, champignons et lichens-Observations opportunistes Flore, Fonge et Bryophytes du CRPF en Midi-Pyrénées': 185, 'Swiss National Fungi Databank': 122, 'HBRG Fungus, Lichen & Lower Plants Dataset': 108} — FongiFrance, sociétés mycologiques, INPN : 1034
   dont jeux FongiFrance / FongiBase : 55 (7 jeux)
-Hydnum repandum : 7483 observations datées depuis 1990 — France 1473 (dont 61 dans l'Ouest, 533 avant 2010), voisins 6010 {'GB': 3688, 'IE': 55, 'BE': 375, 'NL': 1847, 'LU': 45} ; dates de remplissage écartées 357 ; météo en cache 2656, à compléter 117 — par mois [164, 20, 7, 8, 8, 39, 135, 602, 1985, 2774, 1288, 453]
+Hydnum repandum : 7483 observations datées depuis 1990 — France 1473 (dont 61 dans l'Ouest, 533 avant 2010), voisins 6010 {'GB': 3688, 'IE': 55, 'BE': 375, 'NL': 1847, 'LU': 45} ; dates de remplissage écartées 357 ; météo en cache 2738, à compléter 35 — par mois [164, 20, 7, 8, 8, 39, 135, 602, 1985, 2774, 1288, 453]
 
-Appels à l'archive météo : 330 ; reste à compléter : 366
+Appels à l'archive météo : 330 ; reste à compléter : 36
   habitats Boletus edulis : 297 observations précises (≤ 100 m), en cache 303, à lire 0
   habitats Cantharellus cibarius : 145 observations précises (≤ 100 m), en cache 146, à lire 0
   habitats Craterellus tubaeformis : 104 observations précises (≤ 100 m), en cache 106, à lire 0
@@ -29,25 +29,25 @@ Lectures BD Forêt : 0 ; reste à lire : 0 observations
   saison (quinzaines, max = 1) : [0.003, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.002, 0.006, 0.012, 0.022, 0.052, 0.127, 0.24, 0.401, 0.653, 0.91, 1.0, 0.834, 0.478, 0.173, 0.043, 0.01]
   habitats appris en France : {'N': 277, 'B': 247, 'outside': 26, 'n': [26, 49, 22, 5, 8, 104, 15, 0, 28, 6, 20, 0, 9, 11], 'b': [56.0, 35.5, 12.5, 4.0, 5.5, 102.0, 13.5, 1.0, 25.0, 2.5, 18.5, 1.0, 10.0, 16.0], 'aff': [None, 0.804, 1.0, None, None, 0.598, 0.648, None, 0.655, None, 0.632, None, 0.534, 0.414]}
   habitat : {'N': 36, 'outside': 18, 'n': [0, 2, 5, 1, 5, 13, 1, 0, 1, 1, 2, 1, 0, 0, 3, 1], 'relief_mean': 119.5}
-  échantillons : 3354 poussées publiques ; perso : 0 réussites, 0 « rien »
-  modèle météo : {'auc': 0.626, 'auc_nw': 0.553, 'n': 3354}
-  conditions aux poussées (10e / médiane / 90e centile) : {'er': [29.9, 63.8, 110.1], 'r7': [1.6, 15.8, 45.0], 't7': [9.3, 12.9, 16.7], 'ts': [9.1, 13.1, 17.1], 'drop': [-2.0, 0.3, 2.8], 'fmin': [3.3, 7.5, 11.4]}
+  échantillons : 3496 poussées publiques ; perso : 0 réussites, 0 « rien »
+  modèle météo : {'auc': 0.627, 'auc_nw': 0.553, 'n': 3496}
+  conditions aux poussées (10e / médiane / 90e centile) : {'er': [30.1, 63.9, 110.1], 'r7': [1.7, 15.8, 45.0], 't7': [9.3, 12.9, 16.7], 'ts': [9.1, 13.1, 17.1], 'drop': [-2.0, 0.3, 2.8], 'fmin': [3.3, 7.5, 11.4]}
 
 == Cantharellus cibarius
   saison (quinzaines, max = 1) : [0.054, 0.022, 0.008, 0.003, 0.002, 0.001, 0.001, 0.002, 0.026, 0.088, 0.168, 0.268, 0.422, 0.624, 0.799, 0.877, 0.932, 1.0, 0.974, 0.78, 0.473, 0.24, 0.147, 0.1]
   habitats appris en France : {'N': 139, 'B': 128, 'outside': 7, 'n': [7, 19, 16, 7, 1, 40, 9, 0, 20, 3, 17, 0, 5, 2], 'b': [18.0, 11.0, 14.0, 4.0, 2.5, 39.0, 6.5, 2.5, 16.0, 2.5, 20.0, 0.0, 2.5, 7.5], 'aff': [None, 1.0, 0.68, None, None, 0.615, None, None, 0.741, None, 0.514, None, None, 0.212]}
   habitat : {'N': 8, 'outside': 9, 'n': [0, 2, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0], 'relief_mean': 129.6}
-  échantillons : 3641 poussées publiques ; perso : 0 réussites, 0 « rien »
-  modèle météo : {'auc': 0.558, 'auc_nw': 0.652, 'n': 3641}
-  conditions aux poussées (10e / médiane / 90e centile) : {'er': [33.7, 69.5, 120.2], 'r7': [3.1, 20.6, 50.7], 't7': [8.6, 13.7, 17.9], 'ts': [8.4, 13.9, 18.4], 'drop': [-1.9, 0.5, 3.0], 'fmin': [2.8, 8.3, 12.4]}
+  échantillons : 3762 poussées publiques ; perso : 0 réussites, 0 « rien »
+  modèle météo : {'auc': 0.558, 'auc_nw': 0.648, 'n': 3762}
+  conditions aux poussées (10e / médiane / 90e centile) : {'er': [33.5, 69.5, 119.9], 'r7': [3.1, 20.6, 50.7], 't7': [8.6, 13.7, 17.9], 'ts': [8.4, 14.0, 18.4], 'drop': [-1.9, 0.5, 3.0], 'fmin': [2.8, 8.3, 12.4]}
 
 == Craterellus tubaeformis
   saison (quinzaines, max = 1) : [0.073, 0.034, 0.025, 0.016, 0.005, 0.002, 0.002, 0.002, 0.001, 0.006, 0.012, 0.013, 0.017, 0.031, 0.087, 0.248, 0.499, 0.769, 0.998, 1.0, 0.73, 0.435, 0.259, 0.154]
   habitats appris en France : {'N': 102, 'B': 90, 'outside': 4, 'n': [4, 19, 9, 3, 2, 37, 4, 0, 11, 3, 12, 0, 0, 2], 'b': [16.0, 15.0, 7.0, 1.5, 1.0, 40.5, 4.0, 0.5, 8.5, 1.5, 4.5, 0.0, 3.0, 3.0], 'aff': [None, 0.99, None, None, None, 0.725, None, None, 1.0, None, None, None, None, None]}
   habitat : {'N': 22, 'outside': 11, 'n': [0, 1, 6, 0, 1, 7, 3, 0, 1, 1, 2, 0, 0, 0, 0, 0], 'relief_mean': 85.8}
-  échantillons : 1701 poussées publiques ; perso : 0 réussites, 0 « rien »
-  modèle météo : {'auc': 0.55, 'auc_nw': 0.532, 'n': 1701}
-  conditions aux poussées (10e / médiane / 90e centile) : {'er': [30.8, 69.2, 126.2], 'r7': [1.6, 18.9, 51.0], 't7': [6.3, 10.8, 14.2], 'ts': [6.1, 10.8, 14.5], 'drop': [-1.9, 0.4, 2.8], 'fmin': [0.3, 5.5, 9.5]}
+  échantillons : 1733 poussées publiques ; perso : 0 réussites, 0 « rien »
+  modèle météo : {'auc': 0.55, 'auc_nw': 0.539, 'n': 1733}
+  conditions aux poussées (10e / médiane / 90e centile) : {'er': [30.8, 69.2, 125.2], 'r7': [1.6, 19.0, 51.0], 't7': [6.3, 10.8, 14.2], 'ts': [6.1, 10.8, 14.5], 'drop': [-1.9, 0.4, 2.8], 'fmin': [0.3, 5.5, 9.5]}
 
 == Craterellus cornucopioides
   saison (quinzaines, max = 1) : [0.024, 0.012, 0.006, 0.003, 0.004, 0.007, 0.01, 0.005, 0.002, 0.014, 0.027, 0.027, 0.043, 0.089, 0.168, 0.301, 0.505, 0.755, 0.973, 1.0, 0.708, 0.337, 0.131, 0.052]
@@ -61,8 +61,8 @@ Lectures BD Forêt : 0 ; reste à lire : 0 observations
   saison (quinzaines, max = 1) : [0.084, 0.042, 0.015, 0.004, 0.002, 0.002, 0.002, 0.002, 0.002, 0.004, 0.009, 0.016, 0.031, 0.062, 0.146, 0.328, 0.591, 0.843, 1.0, 0.948, 0.664, 0.372, 0.215, 0.139]
   habitats appris en France : {'N': 111, 'B': 100, 'outside': 5, 'n': [5, 18, 13, 4, 1, 40, 6, 1, 11, 3, 8, 0, 1, 5], 'b': [15.5, 15.0, 7.0, 0.0, 3.5, 40.0, 3.0, 1.5, 8.0, 2.0, 6.0, 0.0, 3.5, 11.0], 'aff': [None, 0.891, None, None, None, 0.75, None, None, 1.0, None, None, None, None, 0.375]}
   habitat : {'N': 17, 'outside': 9, 'n': [0, 1, 7, 0, 0, 4, 0, 0, 0, 0, 3, 0, 1, 0, 1, 0], 'relief_mean': 120.0}
-  échantillons : 2727 poussées publiques ; perso : 0 réussites, 0 « rien »
-  modèle météo : {'auc': 0.555, 'auc_nw': 0.498, 'n': 2727}
-  conditions aux poussées (10e / médiane / 90e centile) : {'er': [27.4, 62.8, 120.8], 'r7': [1.5, 16.6, 47.5], 't7': [6.9, 11.5, 15.5], 'ts': [6.7, 11.5, 16.0], 'drop': [-1.8, 0.5, 2.9], 'fmin': [0.9, 6.1, 10.6]}
+  échantillons : 2762 poussées publiques ; perso : 0 réussites, 0 « rien »
+  modèle météo : {'auc': 0.555, 'auc_nw': 0.5, 'n': 2762}
+  conditions aux poussées (10e / médiane / 90e centile) : {'er': [27.3, 62.8, 120.6], 'r7': [1.6, 16.6, 47.5], 't7': [6.9, 11.5, 15.5], 'ts': [6.7, 11.5, 15.9], 'drop': [-1.8, 0.5, 2.9], 'fmin': [0.9, 6.1, 10.6]}
 
-Terminé 2026-12-20T11:03:30+00:00
+Terminé 2026-12-21T13:04:43+00:00
